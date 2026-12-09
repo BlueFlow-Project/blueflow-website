@@ -1,0 +1,22 @@
+{
+  "encoding": "gzip",
+  "bytes": 47739847,
+  "sha256": "4dd31ec40fbc3bae4b47f25b3452a7a87eb6d34c6d4f604ab744eb90bf093a73",
+  "parts": [
+    {
+      "file": "000.bin",
+      "bytes": 16777216,
+      "sha256": "1c7bb887c3f33aafd9a9bb30a2b435a774b2c042d592516c94812d9808cf0878"
+    },
+    {
+      "file": "001.bin",
+      "bytes": 16777216,
+      "sha256": "e2fb5fc2c44a808dda76d42778341bbd9b2856b4d1317a305c1d5a86cce2b792"
+    },
+    {
+      "file": "002.bin",
+      "bytes": 14185415,
+      "sha256": "9de30fb58e747febf3b4c7c35c273933bab0c72fe56db37873510a0da1a9cefd"
+    }
+  ]
+}
