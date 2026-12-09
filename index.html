@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#faf9f5">
+  <meta name="description" content="BlueFlow: interactive 3D reconstructed office assets and camera-only zero-shot agent control demonstrations on a Unitree G1 humanoid.">
+  <title>BlueFlow: From Scans to Zero-Shot Action via Agent-Driven Scene Reconstruction, Task Execution, and Sim-to-Real Learning</title>
+  <link rel="alternate" hreflang="zh-CN" href="?lang=zh">
+  <link rel="alternate" hreflang="en" href="?lang=en">
+  <link rel="icon" href="./favicon.svg?v=20261209c" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=20261209r2">
+  <link rel="stylesheet" href="./opening.css?v=20261209c">
+  <link rel="stylesheet" href="./collections.css?v=20261209a">
+  <link rel="stylesheet" href="./agent-demos.css?v=20261209b">
+  <link rel="stylesheet" href="./project-sections.css?v=20261209r6">
+  <link rel="preload" as="image" href="./assets/film/video-poster.png?v=a3977d8a6d43" fetchpriority="high">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+  <script type="module" src="./language.js?v=20261209r2"></script>
+  <script type="module" src="./opening.js?v=20261209r2"></script>
+  <script type="module" src="./tour.js?v=20261209r2"></script>
+  <script type="module" src="./app.js?v=20261209r2"></script>
+  <script type="module" src="./collections.js?v=20261209r2"></script>
+  <script type="module" src="./agent-demos.js?v=20261209r2"></script>
+  <script type="module" src="./project-sections.js?v=20261209r6"></script></script>
+</head>
+<body class="hero-front">
+  <header class="site-header">
+    <a class="brand" href="#top" data-label="home" aria-label="BlueFlow 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="bf-terracotta" x1="8" y1="4" x2="32" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#cf7556"/><stop offset="100%" stop-color="#a84f32"/></linearGradient><linearGradient id="bf-ink" x1="34" y1="12" x2="18" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2d2b26"/><stop offset="100%" stop-color="#1d1c18"/></linearGradient><linearGradient id="bf-slate" x1="6" y1="32" x2="22" y2="12" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#5a7d91"/><stop offset="100%" stop-color="#3a586b"/></linearGradient></defs><path d="M8.50 10.04L20.00 3.40L32.65 10.70L27.30 12.51L20.00 8.30L13.52 12.04Z" fill="url(#bf-terracotta)"/><path d="M34.38 15.02L34.38 28.30L21.73 35.60L22.84 30.06L30.13 25.85L30.13 18.36Z" fill="url(#bf-ink)"/><path d="M17.12 34.94L5.62 28.30L5.62 13.69L9.87 17.43L9.87 25.85L16.35 29.59Z" fill="url(#bf-slate)"/><path d="M20.00 14.20L25.02 17.10L20.00 20.00L14.98 17.10Z" fill="url(#bf-terracotta)"/><path d="M20.00 20.00L25.02 17.10L25.02 22.90L20.00 25.80Z" fill="url(#bf-ink)"/><path d="M20.00 20.00L20.00 25.80L14.98 22.90L14.98 17.10Z" fill="url(#bf-slate)"/></svg>BlueFlow
+    </a>
+    <nav data-label="categories" aria-label="页面导航"><a href="#overview" data-text="overviewNav">总览</a><a href="#film" data-text="filmNav">漫游</a><a href="#asset-atlas" data-text="assetsNav">三维资产</a><a href="#agent-control" data-text="agentNav">智能体控制</a><a href="#real-robot" data-text="realNav" class="nav-agent">真机部署</a><a href="#findings" data-text="findingsNav">核心发现</a></nav>
+    <div class="header-options">
+      <div class="language-switch" role="group" data-label="language" aria-label="页面语言">
+        <a href="?lang=zh" lang="zh-CN" hreflang="zh-CN" data-lang="zh" aria-current="true" aria-label="中文">中文</a>
+        <a href="?lang=en" lang="en" hreflang="en" data-lang="en" aria-label="English">EN</a>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section class="opening" aria-labelledby="page-title">
+      <div class="opening-stage">
+        <div class="opening-surface" aria-hidden="true">
+          <video id="opening-film" autoplay muted loop playsinline preload="auto" data-source-pending="true" poster="./assets/film/video-poster.png?v=a3977d8a6d43" tabindex="-1">
+            <source data-src="./assets/film/hero-tour.mp4?v=f50a0e6043a3" type="video/mp4">
+          </video>
+          <script data-hero-bootstrap>
+            // Keep a completed local copy and play the same blob on later visits.
+            (async () => {
+              const video = document.getElementById('opening-film');
+              const source = video.querySelector('source');
+              const url = source.dataset.src;
+              video.muted = true;
+              const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+              video.autoplay = !reduced;
+              const start = (src, delivery) => {
+                source.src = src;
+                video.dataset.delivery = delivery;
+                video.dataset.sourcePending = 'false';
+                video.load();
+                if (reduced) video.pause();
+                else video.play().catch(() => {});
+              };
+              const within = (promise,ms) => Promise.race([promise,new Promise((_,reject) => setTimeout(() => reject(new Error('Storage timeout')),ms))]);
+              try {
+                let cache;
+                if (typeof caches !== 'undefined') {
+                  try { cache = await within(caches.open('blueflow-hero-media-v1'),250); } catch {}
+                  const cached = cache ? await within(cache.match(url),500).catch(() => null) : null;
+                  if (cached?.status === 200) {
+                    const blob = await cached.blob();
+                    if (blob.size) {
+                      start(URL.createObjectURL(blob),'local-cache');
+                      return;
+                    }
+                  }
+                }
+                const response = await fetch(url,{cache:'force-cache'});
+                if (!response.ok || response.status !== 200) throw new Error('Incomplete video');
+                const blob = await response.blob();
+                if (!blob.size) throw new Error('Empty video');
+                if (cache) cache.put(url,new Response(blob,{headers:{'Content-Type':'video/mp4'}})).then(async () => {
+                  const current = new URL(url,document.baseURI).href;
+                  for (const key of await cache.keys()) if (key.url !== current) await cache.delete(key);
+                }).catch(() => {});
+                start(URL.createObjectURL(blob),'downloaded');
+              } catch {
+                // Storage may be disabled; ordinary streaming remains available.
+                start(url,'network-stream');
+              }
+            })();
+          </script>
+          <div class="opening-shade"></div>
+        </div>
+        <div class="opening-copy">
+          <p class="opening-eyebrow" data-text="heroEyebrow">Scene Reconstruction · Task Execution · Sim-to-Real</p>
+          <h1 id="page-title"><span class="project-name">BlueFlow:</span> <span class="title-clause">From Scans to Zero-Shot Action</span> <span class="title-clause">via Agent-Driven Scene Reconstruction,</span> <span class="title-clause">Task Execution, and Sim-to-Real Learning</span></h1>
+          <div class="opening-pills">
+            <a class="opening-pill" href="#asset-atlas"><span class="opening-pill-num">01</span><span data-text="pillBuild">Build · 3D Assets</span></a>
+            <a class="opening-pill" href="#agent-control"><span class="opening-pill-num">02</span><span data-text="pillSolve">Solve · Agent Control</span></a>
+            <a class="opening-pill" href="#real-robot"><span class="opening-pill-num">03</span><span data-text="pillReal">Deploy · Real Robot</span></a>
+            <a class="opening-pill" href="#findings"><span class="opening-pill-num">04</span><span data-text="pillRepair">Repair · H1 &amp; H2</span></a>
+          </div>
+        </div>
+        <div class="opening-bottom">
+          <a class="opening-scroll" href="#overview"><span data-text="exploreAssets">Scroll to explore</span><svg viewBox="0 0 20 32" aria-hidden="true"><path d="M10 1v26M4 21l6 6 6-6"/></svg></a>
+          <button id="opening-playback" type="button" aria-controls="opening-film" aria-label="Loading background video"><span class="playback-icon" aria-hidden="true">◌</span><span class="playback-label">Loading film…</span></button>
+        </div>
+      </div>
+    </section>
+    <div class="atlas-shell" inert>
+    <section id="overview" class="overview-section" aria-labelledby="overview-title"></section>
+    <section class="film-section" aria-labelledby="film-title">
+      <div id="film" class="section-heading film-heading"><h2 id="film-title" data-text="filmTitle">Scene walkthrough</h2></div>
+      <div class="film-frame">
+        <div class="film-picture">
+        <video id="tour-film" controls muted playsinline preload="none" data-playlist="./assets/film/walkthrough-hd-2f4758e3c7b1/index.m3u8" poster="./assets/film/video-poster.png?v=a3977d8a6d43" data-label="filmLabel" aria-label="BlueFlow scene walkthrough video">
+          <source src="./assets/film/background-tour.mp4?v=8beeac721667" type="video/mp4">
+        </video>
+        <button id="tour-start" type="button" aria-controls="tour-film" data-label="watchFilm" aria-label="Play the scene walkthrough"><span class="film-play-icon" aria-hidden="true">▷</span><span data-text="watchFilm">Watch the film</span><span class="film-duration">01:10</span></button>
+        </div>
+        <div class="film-controls" id="tour-controls" role="group" data-label="filmControls" aria-label="Video playback controls" hidden>
+          <button id="tour-toggle" type="button" aria-controls="tour-film" aria-label="Play film"><span aria-hidden="true">▷</span></button>
+          <span class="film-clock" id="tour-clock">0:00 / 1:10</span>
+          <div class="film-track"><span class="film-buffered" id="tour-buffered" aria-hidden="true"></span><input id="tour-seek" type="range" min="0" max="69.8" step="0.1" value="0" disabled data-label="filmProgress" aria-label="Video playback position" aria-controls="tour-film"></div>
+          <span class="film-quality" id="tour-quality">1080p · 60 fps</span>
+          <button id="tour-fullscreen" type="button" data-label="filmFullscreen" aria-label="Enter full screen"><span aria-hidden="true">⛶</span></button>
+        </div>
+        <p class="film-status" id="tour-status" role="status" hidden></p>
+      </div>
+    </section>
+    <section class="collection-stage" id="asset-atlas" aria-labelledby="atlas-title">
+    <div class="masthead">
+      <div class="masthead-title">
+        <p class="atlas-name" data-text="fromTheWorld">From the real world</p>
+        <h2 id="atlas-title" data-text="atlas">Asset atlas</h2>
+      </div>
+      <div class="masthead-side"><p><span data-text="agents">基于大语言模型的具身智能体</span><br><span data-text="action">感知、决策与行动</span></p>
+        <div class="atlas-tools"><span id="asset-count"></span><button id="global-spin" type="button" aria-pressed="true">暂停全部旋转</button></div>
+      </div>
+    </div>
+    <div class="orbit-arena">
+      <div class="orbit-track" aria-hidden="true"><span></span></div>
+      <button class="orbit-center" id="overview-open" type="button" data-label="openOverview" aria-label="Open Scene Overview" aria-haspopup="dialog" aria-controls="stage-dialog" aria-expanded="false"><canvas id="orbit-scene" width="1100" height="700" aria-hidden="true"></canvas><span class="orbit-scene-status" data-text="loading">Loading model…</span><span class="orbit-scene-caption"><span data-text="sceneOverviewTitle">Scene Overview</span><span aria-hidden="true">↗</span></span></button>
+    </div>
+    <div class="orbit-bottom"><a class="orbit-enter" href="#objects"><span data-text="orbitHint">Choose a collection, or scroll to explore</span><span aria-hidden="true">↓</span></a><button id="orbit-toggle" type="button" aria-pressed="true"><span aria-hidden="true">Ⅱ</span><span data-orbit-toggle-text>Pause orbit</span></button></div>
+    </section>
+    <nav id="collection-nav" class="collection-nav" data-label="collectionNav" aria-label="Collection directory" inert></nav>
+    <div class="gallery-layout"><div id="gallery" data-label="gallery" aria-label="旋转资产展厅"></div></div>
+    <section id="agent-control" class="agent-section" aria-labelledby="agent-control-title"></section>
+    <section id="real-robot" class="real-section" aria-labelledby="real-robot-title"></section>
+    <section id="findings" class="findings-section" aria-labelledby="findings-title"></section>
+    <footer class="page-footer"><span class="footer-brand">BlueFlow</span><a href="#top" data-text="backToTop">回到顶部 ↑</a></footer>
+    </div>
+  </main>
+  <dialog id="stage-dialog" aria-label="三维展台"></dialog>
+  <dialog id="agent-dialog" aria-label="智能体任务演示影院"></dialog>
+  <dialog id="photo-dialog" aria-label="高清实拍图预览"></dialog>
+  <noscript><p lang="zh-CN">请启用 JavaScript 以切换语言和旋转查看三维资产。</p><p lang="en">Enable JavaScript to switch languages and explore the 3D models.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,98 @@
+/* The existing gallery keeps its paper, typefaces and asset layout. */
+main { max-width: none; padding: 0; }
+.atlas-shell { max-width: 1510px; margin-inline: auto; margin-top: -16vh; margin-top: -16svh; padding-inline: clamp(20px, 5%, 84px); }
+.site-header {
+  position: fixed; inset: 0 0 auto; max-width: none;
+  padding-inline: max(clamp(20px, 5%, 84px), calc((100vw - 1342px) / 2));
+  transition: color .25s, background-color .25s, border-color .25s;
+  z-index: 10;
+}
+.hero-front .site-header { color: var(--ink); border-color: rgba(105,94,77,.18); background: transparent; }
+.hero-front .site-header nav a,
+.hero-front .language-switch a { color: #514b40; }
+.hero-front .language-switch { border-color: rgba(105,94,77,.25); }
+.hero-front .language-switch a[aria-current], .hero-front .site-header nav a:hover { color: #944d35; }
+.opening { height: 100vh; height: 100svh; }
+.opening-stage {
+  position: fixed; inset: 0; z-index: 5; overflow: hidden;
+  color: var(--ink); pointer-events: none; isolation: isolate;
+  --opening-gap: 0%; --opening-feather: 0%; --opening-scale: 1;
+  --opening-opacity: 1; --copy-opacity: 1; --copy-shift: 0px;
+}
+.opening-stage.is-away { visibility: hidden; }
+.opening-surface {
+  position: absolute; inset: 0; background: #f4f0e7 url('./assets/film/video-poster.png?v=a3977d8a6d43') center / cover;
+  opacity: var(--opening-opacity);
+  -webkit-mask-image: linear-gradient(to bottom,
+    #000 calc(50% - var(--opening-gap) - var(--opening-feather)),
+    transparent calc(50% - var(--opening-gap)),
+    transparent calc(50% + var(--opening-gap)),
+    #000 calc(50% + var(--opening-gap) + var(--opening-feather)));
+  mask-image: linear-gradient(to bottom,
+    #000 calc(50% - var(--opening-gap) - var(--opening-feather)),
+    transparent calc(50% - var(--opening-gap)),
+    transparent calc(50% + var(--opening-gap)),
+    #000 calc(50% + var(--opening-gap) + var(--opening-feather)));
+}
+#opening-film { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; transform: scale(var(--opening-scale)); }
+#opening-film.is-resetting { opacity: 0; }
+.opening-shade {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(250,248,241,.86), rgba(245,240,230,.62) 45%, rgba(250,248,241,.79)),
+    radial-gradient(ellipse at 50% 44%, rgba(250,248,241,.22) 15%, transparent 78%);
+}
+.opening-copy {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 102px 24px 126px; text-align: center;
+  opacity: var(--copy-opacity); transform: translateY(var(--copy-shift));
+  text-shadow: 0 1px 24px rgba(250,248,241,.18);
+}
+.opening-eyebrow { font: 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: #655443; margin: 0 0 24px; }
+.opening h1 { font: 400 clamp(22px, 2.7vw, 43px)/1.18 var(--serif); letter-spacing: -.03em; max-width: 1160px; }
+.opening .project-name { display: block; color: var(--ink); font-size: clamp(68px, 8.8vw, 138px); line-height: .98; letter-spacing: -.052em; margin-bottom: 24px; }
+.opening .title-clause { display: block; }
+.opening-bottom { position: absolute; bottom: max(37px, env(safe-area-inset-bottom)); inset-inline: max(clamp(20px, 5%, 84px), calc((100vw - 1342px) / 2)); display: flex; justify-content: space-between; align-items: end; opacity: var(--copy-opacity); }
+.opening-bottom a, .opening-bottom button { pointer-events: auto; }
+.opening-bottom[inert] { pointer-events: none; }
+.opening-scroll { display: inline-flex; align-items: center; gap: 18px; font: 11px/1.5 var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+.opening-scroll svg { width: 16px; height: 27px; fill: none; stroke: currentColor; stroke-width: 1; }
+#opening-playback { display: inline-flex; align-items: center; gap: 9px; padding: 10px 12px; border: 1px solid rgba(105,94,77,.3); border-radius: 2px; background: rgba(250,248,241,.22); font: 11px/1.4 var(--sans); }
+#opening-playback:hover { background: rgba(250,248,241,.65); }
+.playback-icon { width: 12px; text-align: center; font-size: 14px; }
+.film-section { padding-top: clamp(80px, 8svh, 110px); }
+.film-heading { scroll-margin-top: 16px; }
+.film-frame { width: min(100%, calc((100svh - 180px) * 16 / 9)); margin-inline: auto; }
+#tour-film { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: var(--soft); border: 1px solid var(--line); }
+#asset-atlas { scroll-margin-top: 18px; }
+#atlas-title { font: 400 clamp(36px, 4.6vw, 64px)/1.1 var(--serif); letter-spacing: -.035em; margin: 0; }
+.atlas-shell > .masthead { padding-block: clamp(75px, 8vw, 120px) clamp(42px, 5vw, 78px); }
+@media (max-width: 700px) {
+  .opening-copy { padding: 105px 24px 120px; }
+  .opening h1 { font-size: clamp(24px, 4.9vw, 34px); max-width: 600px; }
+  .opening .project-name { font-size: clamp(72px, 15vw, 108px); margin-bottom: 29px; }
+  .opening-eyebrow { font-size: 9px; letter-spacing: .15em; margin-bottom: 24px; }
+  .opening-bottom { bottom: max(28px, env(safe-area-inset-bottom)); }
+}
+@media (max-width: 510px) {
+  .atlas-shell { padding-inline: 18px; }
+  .site-header { padding-inline: 18px; }
+  .opening-copy { padding-inline: 21px; }
+  .opening h1 { font-size: clamp(22px, 5.6vw, 28px); line-height: 1.25; }
+  .opening .project-name { font-size: clamp(65px, 18vw, 86px); }
+  .opening-eyebrow { font-size: 8px; letter-spacing: .09em; }
+  .opening-bottom { inset-inline: 21px; }
+  .opening-scroll { gap: 9px; font-size: 9px; }
+  #opening-playback { font-size: 10px; }
+}
+@media (max-height: 550px) and (min-width: 600px) {
+  .opening-copy { padding-block: 90px 64px; }
+  .opening .project-name { font-size: 62px; margin-bottom: 10px; }
+  .opening h1 { font-size: 25px; }
+  .opening-eyebrow { margin-bottom: 12px; font-size: 9px; }
+  .opening-bottom { bottom: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header { transition: none; }
+  .opening-surface { -webkit-mask-image: none; mask-image: none; }
+  #opening-film, .opening-copy { transform: none; }
+}

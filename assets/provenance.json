@@ -1,0 +1,1946 @@
+{
+  "source_revision": "blue-office-extension / tea-v32 / coke-v25 / G1 chair refinement / furnished blue office and lobby / meeting-posters-nov09",
+  "records": [
+    {
+      "source": "assets/bottles_v32/green_tea.glb",
+      "source_root": "26_Office_Extension_20261029",
+      "output": "assets/models/green_tea_v32.glb",
+      "sha256": "057c404c9802ec06f7d09139bc38909c2b71fd2e56710eb839b1c6eb3ec59f98"
+    },
+    {
+      "source": "objects/coke_v25.glb",
+      "source_root": "27_BlueFlow_Office_Elevator_20261111",
+      "output": "assets/models/coke_v25.glb",
+      "sha256": "95fe35ddb2bce976b2961b5564b2a3030667e993a89495a30ffd1e3315709112",
+      "photo_review": {
+        "revision": "V25",
+        "file": "coke_v25.glb",
+        "model_sha256": "95fe35ddb2bce976b2961b5564b2a3030667e993a89495a30ffd1e3315709112",
+        "bytes": 17300216,
+        "base_v24": "STF_复现重建/26_Office_Extension_20261029/assets/bottles_v24/coke.glb",
+        "base_v24_sha256": "c6d3c1032265a8b6f94e8d009c0f7b5ca0a9de7d819f3bd1e66857f4f14b0f13",
+        "source_photo": "STF_复现重建/0_Preliminary Exploration/0_qixin/item/可乐3.jpg",
+        "source_sha256": "14638c87a864179a582980b8ace1831083749361d68022dd589a983bed101856",
+        "registration": "coke_v24_clarity_work/side/side-v24.json",
+        "observed": "净含量：500毫升。V24 的“升”字撇尖和下方小圆点在纹理中相连。原片同位置有模糊亮斑。",
+        "method": "沿撇尖上方八行的半覆盖边缘延长原笔势，匹配原边缘的过渡宽度以清除圆点。",
+        "sleeve_image_sha256": "7852f331e63988acad5dfd27ab87ad1eedc3e57604279d4109d79eeede8a727c",
+        "prior_sleeve_image_sha256": "54a7925c13762d8b78ff63fcce89965c9ef7902f5403e25e9556ab3dfb653c44",
+        "atlas_pixels": [
+          8192,
+          1966
+        ],
+        "changed_rgb_pixels": 339,
+        "equal_rgb_pixels": 16105133,
+        "changed_bbox_xyxy_half_open": [
+          2957,
+          1869,
+          2981,
+          1891
+        ],
+        "edit_window_xyxy_half_open": [
+          2946,
+          1869,
+          2983,
+          1893
+        ],
+        "fit": {
+          "rows": [
+            1861,
+            1862,
+            1863,
+            1864,
+            1865,
+            1866,
+            1867,
+            1868
+          ],
+          "x_midpoint_at_y1868": 2966.7849205476105,
+          "dx_dy": -1.0906886806926104,
+          "gaussian_sigma_x_px": 1.5941769321024526
+        },
+        "validation": {
+          "meshes": 10,
+          "materials": 10,
+          "accessors": 35,
+          "sleeve_view": 31,
+          "byte_identical_buffer_views": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "images": 3,
+          "unchanged_other_images": 2,
+          "identical_meshes_materials_accessors_textures_nodes_scenes": true,
+          "zero_rgb_differences_outside_edit_window": true
+        },
+        "proof": "proof/coke_v25-sheng.png",
+        "script": "tools/build_coke_v25.py"
+      }
+    },
+    {
+      "source": "assets/racks_refined.glb",
+      "output": "assets/models/shelf-detail.glb",
+      "source_sha256": "58f3e24f3fc7e0b64f0c2025679f1ef8fb6c1575939f1f5f3726bfbb69e0a423",
+      "selected_nodes": [
+        "rack_1__trim_visual",
+        "rack_1__slot_visual",
+        "rack_1__lip_visual",
+        "rack_1__edge_visual",
+        "rack_1__paint_visual",
+        "rack_1__pegboard_1_5_1",
+        "rack_1__pegboard_1_5_-1",
+        "rack_1__pegboard_1_4_1",
+        "rack_1__pegboard_1_4_-1",
+        "rack_1__pegboard_1_3_1",
+        "rack_1__pegboard_1_3_-1",
+        "rack_1__pegboard_1_2_1",
+        "rack_1__pegboard_1_2_-1",
+        "rack_1__pegboard_1_1_1",
+        "rack_1__pegboard_1_1_-1",
+        "rack_1__pegboard_1_0_1",
+        "rack_1__pegboard_1_0_-1",
+        "rack_1__pegboard_0_5_1",
+        "rack_1__pegboard_0_5_-1",
+        "rack_1__pegboard_0_4_1",
+        "rack_1__pegboard_0_4_-1",
+        "rack_1__pegboard_0_3_1",
+        "rack_1__pegboard_0_3_-1",
+        "rack_1__pegboard_0_2_1",
+        "rack_1__pegboard_0_2_-1",
+        "rack_1__pegboard_0_1_1",
+        "rack_1__pegboard_0_1_-1",
+        "rack_1__pegboard_0_0_1",
+        "rack_1__pegboard_0_0_-1"
+      ],
+      "output_sha256": "b1d3ff9a21a55263eb2d078df4b2ca0d2d630b6a9c51306ab25a2be59535d9f7"
+    },
+    {
+      "source": "scene_manifest.json",
+      "selected_object": "rack_1",
+      "output": "assets/models/shelf-core.json",
+      "output_sha256": "71d785ff54ddc5484d8ce3451aabaf5775f2b57e1deb09f4064c7093331d08cf"
+    },
+    {
+      "output": "assets/models/chair.glb",
+      "output_sha256": "e6196a66fdf0edfacf0ca1ba9d285c4a556e105cd45153bebf58d5bf54b947d8",
+      "source": "assets/glass_interface_v12.glb",
+      "source_root": "26_Office_Extension_20261029",
+      "source_sha256": "e102c38c074ff1bb3922e8fc0469d1ea610c8ed65a28a8f5123359dc627dffb7",
+      "selected_chair": "cal12_white_chair_glass_1 (G1)",
+      "builder": "scripts/build_chair.py",
+      "reference_footage": {
+        "direct_white_room": "0_qixin/补充8.mp4 168.89 s G1–G3 and 169.92 s E1",
+        "template_closeups": "0_Environment/bangongshi.mp4, grey chairs only. Front 13.30 s; side 17.58 s; rear 21.84 and 23.73 s."
+      },
+      "frame": "V12 baked world metres, Z up, G1 facing +X",
+      "bounds_metres": [
+        [
+          6.8409326,
+          -19.5606079,
+          -0.0
+        ],
+        [
+          7.5219704,
+          -18.9793943,
+          1.0881868
+        ]
+      ],
+      "extent_before_m": [
+        0.6810721755027771,
+        0.580780029296875,
+        1.0878851413726807
+      ],
+      "extent_after_m": [
+        0.6810378,
+        0.5812136,
+        1.0881868
+      ],
+      "ground_glide_center_error_max_m": 8.385738102408388e-07,
+      "interpretation": [
+        "White-room grey moulding, rear silver crown and underside return are independently visible in warm-room and blue-room footage.",
+        "The visible tiled mesh is an estimate of the photographed two-way grey knit. Its pitch and aperture are not measured.",
+        "Hidden joint inserts, foam cross-section, slat count, and steel ovalisation are modelled continuously at the scale supported by legacy G1; the videos do not provide manufacturing measurements.",
+        "V12 G1 is a tracked placement of the existing blue-room grey-chair template. World pose and floor-glide landing centres are used as registration, without changing any engineering or collision file."
+      ]
+    },
+    {
+      "output": "assets/models/blue-office.glb",
+      "output_sha256": "b8c5d13f625cb9d76f249a396ac38cf509058c820914fd263335a253cbf0c607",
+      "source_root": "26_Office_Extension_20261029",
+      "builder": "scripts/build_blue_room.py",
+      "sources": [
+        {
+          "path": "scene_manifest.json",
+          "sha256": "1628e91607a485d6f97435f37c5bdce8cc5abcb3a52b329269fc9aba10b1f0ac"
+        },
+        {
+          "path": "assets/structure_tangent.glb",
+          "sha256": "a7d3d00aea8fa884c701f62f4ab36ac0ccdd86f04ed6fa33d99242e7b26c8853"
+        },
+        {
+          "path": "assets/meeting_extension.glb",
+          "sha256": "4036337b5c7a9eda93add1dc44afb1c2894f253975c88fa799fb2085147585dc"
+        },
+        {
+          "path": "assets/floor_replacement.glb",
+          "sha256": "c5aea937c6bc287e45d07f1aee78d4233f77b45bcc2c6c9e98a89deaf4ffb739"
+        }
+      ],
+      "frame": "registered survey coordinates, meters, +Z up",
+      "bounds_metres": [
+        [
+          5.888,
+          -17.0999966,
+          -0.006
+        ],
+        [
+          10.7720003,
+          -10.6479998,
+          2.8479999
+        ]
+      ],
+      "components": {
+        "straight_partition": [
+          "cal2_blue_east_wall",
+          "cal2_blue_south_partition"
+        ],
+        "glass_door_and_hardware": [
+          "cal3_blue_central_pier",
+          "cal3_blue_door_closer",
+          "cal3_blue_door_seam_joint",
+          "cal3_blue_fixed_glass",
+          "cal3_blue_fixed_joint",
+          "cal3_blue_glass_door",
+          "cal3_blue_hinge_0.22",
+          "cal3_blue_hinge_2.12",
+          "cal3_blue_opening_head",
+          "cal3_blue_pull_-1",
+          "cal3_blue_pull_1",
+          "cal3_blue_pull_mount_-1_0.79",
+          "cal3_blue_pull_mount_-1_1.57",
+          "cal3_blue_pull_mount_1_0.79",
+          "cal3_blue_pull_mount_1_1.57",
+          "cal3_blue_reader_body",
+          "cal3_blue_reader_indicator",
+          "cal3_blue_reader_screen"
+        ],
+        "curved_shell_and_returns": [
+          "cal5_blue_crown_cap",
+          "cal5_blue_inner_arc",
+          "cal5_blue_outer_arc",
+          "cal7_blue_deep_reveal",
+          "cal7_blue_horizontal_lintel",
+          "cal7_blue_slanted_black_foot",
+          "cal7_blue_slanted_return",
+          "cal7_blue_upper_closure",
+          "cal7_blue_upper_front_closure"
+        ],
+        "display": [
+          "meeting_screen_0",
+          "meeting_screen_1"
+        ],
+        "floor_stand": [
+          "meeting_screen_2",
+          "meeting_screen_3",
+          "meeting_screen_4",
+          "meeting_screen_5",
+          "meeting_screen_6"
+        ],
+        "room_floor": [
+          "cal2_floor_grey__blue_meeting_room"
+        ],
+        "derived_seam_return": [
+          "blue_room_east_arc_return"
+        ],
+        "interior_ceiling": [
+          "blue_room_ceiling_edge",
+          "blue_room_interior_ceiling"
+        ],
+        "conference_table": [
+          "meeting_conference_table_0",
+          "meeting_conference_table_1",
+          "meeting_conference_table_8",
+          "meeting_conference_table_9",
+          "meeting_conference_table_10",
+          "meeting_conference_table_11",
+          "meeting_conference_table_13",
+          "meeting_conference_table_14",
+          "meeting_conference_table_15",
+          "meeting_conference_table_17",
+          "meeting_conference_table_18",
+          "meeting_conference_table_19",
+          "meeting_conference_table_20",
+          "meeting_conference_table_22",
+          "meeting_conference_table_23",
+          "meeting_conference_table_24",
+          "meeting_conference_table_26",
+          "meeting_conference_table_27",
+          "meeting_conference_table_28",
+          "meeting_conference_table_29",
+          "meeting_conference_table_30"
+        ],
+        "black_side_chairs": [
+          "meeting_chair_black_white_1_0",
+          "meeting_chair_black_white_1_1",
+          "meeting_chair_black_white_1_3",
+          "meeting_chair_black_white_1_4",
+          "meeting_chair_black_white_1_6",
+          "meeting_chair_black_white_1_14",
+          "meeting_chair_black_white_1_15",
+          "meeting_chair_black_white_1_16",
+          "meeting_chair_black_white_1_17",
+          "meeting_chair_black_white_1_19",
+          "meeting_chair_black_white_1_20",
+          "meeting_chair_black_white_1_21",
+          "meeting_chair_black_white_1_29",
+          "meeting_chair_black_white_1_30",
+          "meeting_chair_black_white_1_31",
+          "meeting_chair_black_white_1_32",
+          "meeting_chair_black_white_1_34",
+          "meeting_chair_black_white_1_35",
+          "meeting_chair_black_white_1_36",
+          "meeting_chair_black_white_1_37",
+          "meeting_chair_black_white_1_38",
+          "meeting_chair_black_white_1_39",
+          "meeting_chair_black_white_1_41",
+          "meeting_chair_black_white_1_42",
+          "meeting_chair_black_white_2_0",
+          "meeting_chair_black_white_2_1",
+          "meeting_chair_black_white_2_3",
+          "meeting_chair_black_white_2_4",
+          "meeting_chair_black_white_2_6",
+          "meeting_chair_black_white_2_14",
+          "meeting_chair_black_white_2_15",
+          "meeting_chair_black_white_2_16",
+          "meeting_chair_black_white_2_17",
+          "meeting_chair_black_white_2_19",
+          "meeting_chair_black_white_2_20",
+          "meeting_chair_black_white_2_21",
+          "meeting_chair_black_white_2_29",
+          "meeting_chair_black_white_2_30",
+          "meeting_chair_black_white_2_31",
+          "meeting_chair_black_white_2_32",
+          "meeting_chair_black_white_2_34",
+          "meeting_chair_black_white_2_35",
+          "meeting_chair_black_white_2_36",
+          "meeting_chair_black_white_2_37",
+          "meeting_chair_black_white_2_38",
+          "meeting_chair_black_white_2_39",
+          "meeting_chair_black_white_2_41",
+          "meeting_chair_black_white_2_42",
+          "meeting_chair_black_white_3_0",
+          "meeting_chair_black_white_3_1",
+          "meeting_chair_black_white_3_3",
+          "meeting_chair_black_white_3_4",
+          "meeting_chair_black_white_3_6",
+          "meeting_chair_black_white_3_14",
+          "meeting_chair_black_white_3_15",
+          "meeting_chair_black_white_3_16",
+          "meeting_chair_black_white_3_17",
+          "meeting_chair_black_white_3_19",
+          "meeting_chair_black_white_3_20",
+          "meeting_chair_black_white_3_21",
+          "meeting_chair_black_white_3_29",
+          "meeting_chair_black_white_3_30",
+          "meeting_chair_black_white_3_31",
+          "meeting_chair_black_white_3_32",
+          "meeting_chair_black_white_3_34",
+          "meeting_chair_black_white_3_35",
+          "meeting_chair_black_white_3_36",
+          "meeting_chair_black_white_3_37",
+          "meeting_chair_black_white_3_38",
+          "meeting_chair_black_white_3_39",
+          "meeting_chair_black_white_3_41",
+          "meeting_chair_black_white_3_42",
+          "meeting_chair_black_glass_1_0",
+          "meeting_chair_black_glass_1_1",
+          "meeting_chair_black_glass_1_3",
+          "meeting_chair_black_glass_1_4",
+          "meeting_chair_black_glass_1_6",
+          "meeting_chair_black_glass_1_14",
+          "meeting_chair_black_glass_1_15",
+          "meeting_chair_black_glass_1_16",
+          "meeting_chair_black_glass_1_17",
+          "meeting_chair_black_glass_1_19",
+          "meeting_chair_black_glass_1_20",
+          "meeting_chair_black_glass_1_21",
+          "meeting_chair_black_glass_1_29",
+          "meeting_chair_black_glass_1_30",
+          "meeting_chair_black_glass_1_31",
+          "meeting_chair_black_glass_1_32",
+          "meeting_chair_black_glass_1_34",
+          "meeting_chair_black_glass_1_35",
+          "meeting_chair_black_glass_1_36",
+          "meeting_chair_black_glass_1_37",
+          "meeting_chair_black_glass_1_38",
+          "meeting_chair_black_glass_1_39",
+          "meeting_chair_black_glass_1_41",
+          "meeting_chair_black_glass_1_42",
+          "meeting_chair_black_glass_2_0",
+          "meeting_chair_black_glass_2_1",
+          "meeting_chair_black_glass_2_3",
+          "meeting_chair_black_glass_2_4",
+          "meeting_chair_black_glass_2_6",
+          "meeting_chair_black_glass_2_14",
+          "meeting_chair_black_glass_2_15",
+          "meeting_chair_black_glass_2_16",
+          "meeting_chair_black_glass_2_17",
+          "meeting_chair_black_glass_2_19",
+          "meeting_chair_black_glass_2_20",
+          "meeting_chair_black_glass_2_21",
+          "meeting_chair_black_glass_2_29",
+          "meeting_chair_black_glass_2_30",
+          "meeting_chair_black_glass_2_31",
+          "meeting_chair_black_glass_2_32",
+          "meeting_chair_black_glass_2_34",
+          "meeting_chair_black_glass_2_35",
+          "meeting_chair_black_glass_2_36",
+          "meeting_chair_black_glass_2_37",
+          "meeting_chair_black_glass_2_38",
+          "meeting_chair_black_glass_2_39",
+          "meeting_chair_black_glass_2_41",
+          "meeting_chair_black_glass_2_42",
+          "meeting_chair_black_glass_3_0",
+          "meeting_chair_black_glass_3_1",
+          "meeting_chair_black_glass_3_3",
+          "meeting_chair_black_glass_3_4",
+          "meeting_chair_black_glass_3_6",
+          "meeting_chair_black_glass_3_14",
+          "meeting_chair_black_glass_3_15",
+          "meeting_chair_black_glass_3_16",
+          "meeting_chair_black_glass_3_17",
+          "meeting_chair_black_glass_3_19",
+          "meeting_chair_black_glass_3_20",
+          "meeting_chair_black_glass_3_21",
+          "meeting_chair_black_glass_3_29",
+          "meeting_chair_black_glass_3_30",
+          "meeting_chair_black_glass_3_31",
+          "meeting_chair_black_glass_3_32",
+          "meeting_chair_black_glass_3_34",
+          "meeting_chair_black_glass_3_35",
+          "meeting_chair_black_glass_3_36",
+          "meeting_chair_black_glass_3_37",
+          "meeting_chair_black_glass_3_38",
+          "meeting_chair_black_glass_3_39",
+          "meeting_chair_black_glass_3_41",
+          "meeting_chair_black_glass_3_42"
+        ],
+        "grey_end_chair": [
+          "meeting_chair_grey_end_0",
+          "meeting_chair_grey_end_1",
+          "meeting_chair_grey_end_3",
+          "meeting_chair_grey_end_4",
+          "meeting_chair_grey_end_6",
+          "meeting_chair_grey_end_14",
+          "meeting_chair_grey_end_15",
+          "meeting_chair_grey_end_16",
+          "meeting_chair_grey_end_17",
+          "meeting_chair_grey_end_19",
+          "meeting_chair_grey_end_20",
+          "meeting_chair_grey_end_21",
+          "meeting_chair_grey_end_29",
+          "meeting_chair_grey_end_30",
+          "meeting_chair_grey_end_31",
+          "meeting_chair_grey_end_32",
+          "meeting_chair_grey_end_34",
+          "meeting_chair_grey_end_35",
+          "meeting_chair_grey_end_36",
+          "meeting_chair_grey_end_37",
+          "meeting_chair_grey_end_38",
+          "meeting_chair_grey_end_39",
+          "meeting_chair_grey_end_41",
+          "meeting_chair_grey_end_42"
+        ],
+        "grey_spare_chairs": [
+          "meeting_chair_grey_spare_1_0",
+          "meeting_chair_grey_spare_1_1",
+          "meeting_chair_grey_spare_1_3",
+          "meeting_chair_grey_spare_1_4",
+          "meeting_chair_grey_spare_1_6",
+          "meeting_chair_grey_spare_1_14",
+          "meeting_chair_grey_spare_1_15",
+          "meeting_chair_grey_spare_1_16",
+          "meeting_chair_grey_spare_1_17",
+          "meeting_chair_grey_spare_1_19",
+          "meeting_chair_grey_spare_1_20",
+          "meeting_chair_grey_spare_1_21",
+          "meeting_chair_grey_spare_1_29",
+          "meeting_chair_grey_spare_1_30",
+          "meeting_chair_grey_spare_1_31",
+          "meeting_chair_grey_spare_1_32",
+          "meeting_chair_grey_spare_1_34",
+          "meeting_chair_grey_spare_1_35",
+          "meeting_chair_grey_spare_1_36",
+          "meeting_chair_grey_spare_1_37",
+          "meeting_chair_grey_spare_1_38",
+          "meeting_chair_grey_spare_1_39",
+          "meeting_chair_grey_spare_1_41",
+          "meeting_chair_grey_spare_1_42",
+          "meeting_chair_grey_spare_2_0",
+          "meeting_chair_grey_spare_2_1",
+          "meeting_chair_grey_spare_2_3",
+          "meeting_chair_grey_spare_2_4",
+          "meeting_chair_grey_spare_2_6",
+          "meeting_chair_grey_spare_2_14",
+          "meeting_chair_grey_spare_2_15",
+          "meeting_chair_grey_spare_2_16",
+          "meeting_chair_grey_spare_2_17",
+          "meeting_chair_grey_spare_2_19",
+          "meeting_chair_grey_spare_2_20",
+          "meeting_chair_grey_spare_2_21",
+          "meeting_chair_grey_spare_2_29",
+          "meeting_chair_grey_spare_2_30",
+          "meeting_chair_grey_spare_2_31",
+          "meeting_chair_grey_spare_2_32",
+          "meeting_chair_grey_spare_2_34",
+          "meeting_chair_grey_spare_2_35",
+          "meeting_chair_grey_spare_2_36",
+          "meeting_chair_grey_spare_2_37",
+          "meeting_chair_grey_spare_2_38",
+          "meeting_chair_grey_spare_2_39",
+          "meeting_chair_grey_spare_2_41",
+          "meeting_chair_grey_spare_2_42"
+        ]
+      },
+      "floor": {
+        "interior_m2": 22.889979494266136,
+        "including_wall_bearings_m2": 24.66847203778271,
+        "inner_arc_base_vertices": 161,
+        "inner_arc_radius_m": 1.9530000686645508,
+        "curved_wall_foot_to_fixed_glass_m": 0.002944356201149745,
+        "samples_per_wall_contact": 51,
+        "tangent_to_inner_arc_endpoint_crosscut_m": 0.44900035858154297,
+        "method": "The original grey floor is clipped to the arc at ground height, west return, fixed glass line, closed threshold line, shared rear partition and east straight wall. Wall bearings are included in the final cut.",
+        "source_node": "cal2_floor_grey",
+        "source_planar_area_m2": 213.0052872339365,
+        "top_area_m2": 24.66847203778271,
+        "outside_original_floor_m2": 0.0,
+        "top_z_m": 0.0,
+        "cut_edge_thickness_m": 0.006,
+        "display_floor_faces": 696,
+        "source_shader": {
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.2627450980392157,
+              0.28627450980392155,
+              0.30196078431372547,
+              1.0
+            ],
+            "roughnessFactor": 0.7,
+            "metallicFactor": 0.03
+          },
+          "name": "cal2_floor_grey",
+          "alphaMode": "OPAQUE",
+          "doubleSided": true
+        },
+        "east_reference": "Original side-wall foot used to trace the intact room floor.",
+        "floor_to_measured_boundary_plan_gap_m": {
+          "curved_inner_foot": 0.0,
+          "long_east_wall": 9.265136213798542e-09,
+          "rear_partition": 0.0,
+          "solid_west_return": 0.0,
+          "fixed_west_glass": 0.0,
+          "open_threshold": 0.0
+        }
+      },
+      "door": {
+        "source_leaf": "cal3_blue_glass_door",
+        "source_hinge_xy_m": [
+          6.402107004939013,
+          -16.875
+        ],
+        "reference_width_m": 0.92,
+        "mesh_width_m": 0.9199998010230291,
+        "manifest_degrees": 55.0,
+        "mesh_degrees_from_closed_toward_positive_x": 55.00002079636181,
+        "source_angle_status": "estimated_from_video",
+        "glass_alpha_mode": "BLEND",
+        "gallery_degrees_from_closed": 0.0
+      },
+      "screen": {
+        "nodes": [
+          "meeting_screen_0",
+          "meeting_screen_1",
+          "meeting_screen_2",
+          "meeting_screen_3",
+          "meeting_screen_4",
+          "meeting_screen_5",
+          "meeting_screen_6"
+        ],
+        "world_transform_column_major": [
+          0.999902524009304,
+          0.013962180339145366,
+          0.0,
+          0.0,
+          -0.013962180339145366,
+          0.999902524009304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.0,
+          0.2597244110418746,
+          0.4968989030208153,
+          0.0,
+          1.0
+        ],
+        "active_front_normal_xy": [
+          -0.013969509280353143,
+          0.9999024216444653
+        ],
+        "active_picture_bounds_m": [
+          [
+            7.555568218231201,
+            -16.709909439086914,
+            0.9850000143051147
+          ],
+          [
+            9.305509567260742,
+            -16.67747688293457,
+            1.965000033378601
+          ]
+        ],
+        "source_description": "Registered black display with its original uprights, floor rails and crossbar at the rear partition."
+      },
+      "table": {
+        "id": "meeting_conference_table",
+        "role": "conference_table",
+        "source_node_count": 21,
+        "source_center_xy_m": [
+          8.462233781814575,
+          -13.949984312057495
+        ],
+        "source_facing_or_long_axis_xy": [
+          -0.013962350469258844,
+          0.9999025216336708
+        ],
+        "target_center_xy_m": [
+          8.431055784225464,
+          -14.254232535861766
+        ],
+        "facing_or_long_axis_xy": [
+          0,
+          1
+        ],
+        "registered_world_to_display_world": [
+          [
+            0.9999025216336708,
+            0.013962350469258823,
+            0.0,
+            0.16442145714104583
+          ],
+          [
+            -0.013962350469258823,
+            0.9999025216336708,
+            -0.0,
+            -0.1874553716708327
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0,
+            -0.004999999888241291
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "display_bounds_m": [
+          [
+            7.6310553550720215,
+            -15.844232559204102,
+            0.0
+          ],
+          [
+            9.231056213378906,
+            -12.664233207702637,
+            0.7584999799728394
+          ]
+        ],
+        "contact_z_m": 0.0,
+        "tabletop_width_m": 1.6000012131934938,
+        "tabletop_length_m": 3.179999590600449,
+        "tabletop_top_z_m": 0.7530000163242221,
+        "outlet_count": 2,
+        "outlet_nodes": [
+          "meeting_conference_table_27",
+          "meeting_conference_table_28",
+          "meeting_conference_table_29",
+          "meeting_conference_table_30"
+        ],
+        "center_relation": "Axis aligned with the screen center X and the floor footprint centroid Y."
+      },
+      "seating": {
+        "chair_count": 9,
+        "black_side_count": 6,
+        "grey_end_count": 1,
+        "grey_spare_count": 2,
+        "row_pitch_m": 1.02,
+        "side_offset_from_long_axis_m": 1.170000606596747,
+        "spare_pair_pitch_m": 1.82,
+        "chairs": [
+          {
+            "id": "meeting_chair_black_white_1",
+            "role": "black_side_chairs",
+            "source_node_count": 24,
+            "source_center_xy_m": [
+              9.600925922393799,
+              -12.77379560470581
+            ],
+            "source_facing_or_long_axis_xy": [
+              -0.9997579083537991,
+              0.022002833545630436
+            ],
+            "target_center_xy_m": [
+              9.601056390822212,
+              -13.234232535861766
+            ],
+            "facing_or_long_axis_xy": [
+              -1,
+              0
+            ],
+            "registered_world_to_display_world": [
+              [
+                0.999757908353799,
+                -0.022002833545630474,
+                0.0,
+                -0.27860492604622955
+              ],
+              [
+                0.022002833545630474,
+                0.999757908353799,
+                0.0,
+                -0.6747769353164941
+              ],
+              [
+                0.0,
+                0.0,
+                0.9999999999999999,
+                -0.004999999888241291
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_bounds_m": [
+              [
+                9.299237251281738,
+                -13.524574279785156,
+                -8.673617379884035e-19
+              ],
+              [
+                9.980384826660156,
+                -12.943893432617188,
+                1.0878851413726807
+              ]
+            ],
+            "contact_z_m": -8.673617379884035e-19
+          },
+          {
+            "id": "meeting_chair_black_white_2",
+            "role": "black_side_chairs",
+            "source_node_count": 24,
+            "source_center_xy_m": [
+              9.625169277191162,
+              -13.793857097625732
+            ],
+            "source_facing_or_long_axis_xy": [
+              -0.9991411743530502,
+              -0.0414356574994021
+            ],
+            "target_center_xy_m": [
+              9.601056390822212,
+              -14.254232535861766
+            ],
+            "facing_or_long_axis_xy": [
+              -1,
+              0
+            ],
+            "registered_world_to_display_world": [
+              [
+                0.9991411743530503,
+                0.04143565749940206,
+                0.0,
+                0.5557109941554508
+              ],
+              [
+                -0.04143565749940206,
+                0.9991411743530503,
+                0.0,
+                -0.07339673893837251
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.004999999888241291
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_bounds_m": [
+              [
+                9.298839569091797,
+                -14.545138359069824,
+                0.0
+              ],
+              [
+                9.98038387298584,
+                -13.963321685791016,
+                1.0878851413726807
+              ]
+            ],
+            "contact_z_m": 0.0
+          },
+          {
+            "id": "meeting_chair_black_white_3",
+            "role": "black_side_chairs",
+            "source_node_count": 24,
+            "source_center_xy_m": [
+              9.609416961669922,
+              -14.814250946044922
+            ],
+            "source_facing_or_long_axis_xy": [
+              -0.998356927738697,
+              -0.05730135108485972
+            ],
+            "target_center_xy_m": [
+              9.601056390822212,
+              -15.274232535861765
+            ],
+            "facing_or_long_axis_xy": [
+              -1,
+              0
+            ],
+            "registered_world_to_display_world": [
+              [
+                0.9983569277386968,
+                0.057301351084860126,
+                0.0,
+                0.8563049901278479
+              ],
+              [
+                -0.057301351084860126,
+                0.9983569277386968,
+                0.0,
+                0.06631010042318408
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.004999999888241291
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_bounds_m": [
+              [
+                9.298611640930176,
+                -15.565282821655273,
+                0.0
+              ],
+              [
+                9.98038387298584,
+                -14.983177185058594,
+                1.0878851413726807
+              ]
+            ],
+            "contact_z_m": 0.0
+          },
+          {
+            "id": "meeting_chair_black_glass_1",
+            "role": "black_side_chairs",
+            "source_node_count": 24,
+            "source_center_xy_m": [
+              7.305504560470581,
+              -12.76701307296753
+            ],
+            "source_facing_or_long_axis_xy": [
+              0.9805755721607983,
+              -0.19614165106249912
+            ],
+            "target_center_xy_m": [
+              7.261055177628717,
+              -13.234232535861766
+            ],
+            "facing_or_long_axis_xy": [
+              1,
+              0
+            ],
+            "registered_world_to_display_world": [
+              [
+                0.9805755721607984,
+                -0.19614165106249912,
+                0.0,
+                -2.406687159946407
+              ],
+              [
+                0.19614165106249912,
+                0.9805755721607984,
+                0.0,
+                -2.148125113387554
+              ],
+              [
+                0.0,
+                0.0,
+                1.0000000000000002,
+                -0.004999999888241291
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_bounds_m": [
+              [
+                6.881747245788574,
+                -13.52627944946289,
+                8.673617379884035e-19
+              ],
+              [
+                7.56547737121582,
+                -12.942161560058594,
+                1.0878851413726807
+              ]
+            ],
+            "contact_z_m": 8.673617379884035e-19
+          },
+          {
+            "id": "meeting_chair_black_glass_2",
+            "role": "black_side_chairs",
+            "source_node_count": 24,
+            "source_center_xy_m": [
+              6.993601560592651,
+              -13.70029067993164
+            ],
+            "source_facing_or_long_axis_xy": [
+              0.9986464201356255,
+              0.052012763340351625
+            ],
+            "target_center_xy_m": [
+              7.261055177628717,
+              -14.254232535861766
+            ],
+            "facing_or_long_axis_xy": [
+              1,
+              0
+            ],
+            "registered_world_to_display_world": [
+              [
+                0.9986464201356257,
+                0.05201276334035163,
+                0.0,
+                0.9895099921172497
+              ],
+              [
+                -0.05201276334035163,
+                0.9986464201356257,
+                -0.0,
+                -0.20872975066273725
+              ],
+              [
+                -0.0,
+                0.0,
+                0.9999999999999999,
+                -0.004999999888241291
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_bounds_m": [
+              [
+                6.881728172302246,
+                -14.54524040222168,
+                -8.673617379884035e-19
+              ],
+              [
+                7.563423156738281,
+                -13.963231086730957,
+                1.0878851413726807
+              ]
+            ],
+            "contact_z_m": -8.673617379884035e-19
+          },
+          {
+            "id": "meeting_chair_black_glass_3",
+            "role": "black_side_chairs",
+            "source_node_count": 24,
+            "source_center_xy_m": [
+              7.5933754444122314,
+              -15.112428665161133
+            ],
+            "source_facing_or_long_axis_xy": [
+              0.9996273802108364,
+              -0.027296533348024943
+            ],
+            "target_center_xy_m": [
+              7.261055177628717,
+              -15.274232535861765
+            ],
+            "facing_or_long_axis_xy": [
+              1,
+              0
+            ],
+            "registered_world_to_display_world": [
+              [
+                0.9996273802108364,
+                -0.027296533348024943,
+                0.0,
+                -0.7420077378545971
+              ],
+              [
+                0.027296533348024943,
+                0.9996273802108364,
+                0.0,
+                -0.3747078867260658
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.004999999888241291
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_bounds_m": [
+              [
+                6.8817267417907715,
+                -15.564599990844727,
+                0.0
+              ],
+              [
+                7.562948703765869,
+                -14.98386287689209,
+                1.0878851413726807
+              ]
+            ],
+            "contact_z_m": 0.0
+          },
+          {
+            "id": "meeting_chair_grey_end",
+            "role": "grey_end_chair",
+            "source_node_count": 24,
+            "source_center_xy_m": [
+              8.453714847564697,
+              -11.89490032196045
+            ],
+            "source_facing_or_long_axis_xy": [
+              0.05201598698198326,
+              -0.9986462522326364
+            ],
+            "target_center_xy_m": [
+              8.431055784225464,
+              -12.32923274056154
+            ],
+            "facing_or_long_axis_xy": [
+              0,
+              -1
+            ],
+            "registered_world_to_display_world": [
+              [
+                0.9986462522326363,
+                0.05201598698198309,
+                0.0,
+                0.6075101145606681
+              ],
+              [
+                -0.05201598698198309,
+                0.9986462522326363,
+                -0.0,
+                -0.010706791894637746
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                -0.004999999888241291
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_bounds_m": [
+              [
+                8.140048027038574,
+                -12.631601333618164,
+                0.0
+              ],
+              [
+                8.722057342529297,
+                -11.949904441833496,
+                1.0878851413726807
+              ]
+            ],
+            "contact_z_m": 0.0
+          },
+          {
+            "id": "meeting_chair_grey_spare_1",
+            "role": "grey_spare_chairs",
+            "source_node_count": 24,
+            "source_center_xy_m": [
+              9.04857063293457,
+              -11.705564975738525
+            ],
+            "source_facing_or_long_axis_xy": [
+              -0.01670548474707258,
+              -0.9998604536530912
+            ],
+            "target_center_xy_m": [
+              9.341055784225464,
+              -16.17923233116199
+            ],
+            "facing_or_long_axis_xy": [
+              0,
+              1
+            ],
+            "registered_world_to_display_world": [
+              [
+                -0.9998604536530912,
+                0.016705484747072202,
+                0.0,
+                18.583910859341522
+              ],
+              [
+                -0.016705484747072202,
+                -0.9998604536530912,
+                0.0,
+                -27.732003079378355
+              ],
+              [
+                0.0,
+                0.0,
+                0.9999999999999999,
+                -0.004999999888241291
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_bounds_m": [
+              [
+                9.050664901733398,
+                -16.55855941772461,
+                -8.673617379884035e-19
+              ],
+              [
+                9.63144588470459,
+                -15.87748908996582,
+                1.0878851413726807
+              ]
+            ],
+            "contact_z_m": -8.673617379884035e-19
+          },
+          {
+            "id": "meeting_chair_grey_spare_2",
+            "role": "grey_spare_chairs",
+            "source_node_count": 24,
+            "source_center_xy_m": [
+              7.843996286392212,
+              -11.55305004119873
+            ],
+            "source_facing_or_long_axis_xy": [
+              0.05730305078121375,
+              -0.9983568301820576
+            ],
+            "target_center_xy_m": [
+              7.521055784225464,
+              -16.17923233116199
+            ],
+            "facing_or_long_axis_xy": [
+              0,
+              1
+            ],
+            "registered_world_to_display_world": [
+              [
+                -0.9983568301820576,
+                -0.057303050781213775,
+                0.0,
+                14.690138039479109
+              ],
+              [
+                0.057303050781213775,
+                -0.9983568301820576,
+                0.0,
+                -28.16278366675463
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.004999999888241291
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_bounds_m": [
+              [
+                7.230006217956543,
+                -16.55855941772461,
+                0.0
+              ],
+              [
+                7.812112331390381,
+                -15.876787185668945,
+                1.0878851413726807
+              ]
+            ],
+            "contact_z_m": 0.0
+          }
+        ],
+        "clearances": {
+          "chair_to_chair_plan_m": 0.3122261543971679,
+          "chair_to_table_plan_m": 0.03505157107849217,
+          "furniture_to_display_and_support_plan_m": 0.07124316127017555,
+          "furniture_to_door_and_handles_plan_m": 0.07092080434093163,
+          "furniture_to_door_swing_envelope_plan_m": 0.07078570087395351,
+          "minimum_height_resolved_chair_to_inner_arc_m": 0.30124397706545647,
+          "furniture_to_floor_crop_edge_plan_m": 0.4113585726811601
+        },
+        "source_evidence": "The active meeting_extension layer contains these nine original chairs, each with 24 visible mesh parts. The V7 source applied explicit wall-clearance translations to its two grey spare chairs. All nine groups retain their own geometry, finish and original room roles.",
+        "display_layout": "Three opposing black pairs and a centered grey end chair face the table. Two grey spare chairs flank the screen on the rear side, facing into the room. Final rigid poses are the requested display arrangement."
+      },
+      "camera": {
+        "projection": "rectilinear perspective",
+        "eye_world_m": [
+          8.431055784225464,
+          -14.254232535861766,
+          1.6
+        ],
+        "facing_xy_m": [
+          8.303209070212986,
+          -16.693693161010742
+        ],
+        "default_pitch_degrees": -10,
+        "default_vertical_fov_limit_degrees": 86,
+        "default_horizontal_fov_limit_degrees": 108,
+        "view": "Standing at the room center, initially facing the screen. Continuous 360-degree yaw and manual pitch."
+      },
+      "east_arc_joint": {
+        "file_source": "structure_tangent.glb",
+        "source_nodes": [
+          "cal5_blue_outer_arc",
+          "cal5_blue_inner_arc",
+          "cal5_blue_crown_cap",
+          "cal2_blue_east_wall"
+        ],
+        "finish_source": "cal2_blue_east_wall",
+        "section_heights": 162,
+        "source_top_z_m": 2.7200000286102295,
+        "straight_wall_inner_x_m": 10.692000389099121,
+        "seam_y_m": -13.050000190734863,
+        "wall_thickness_m": 0.07999992370605469,
+        "original_outer_gap_m_at_floor": 0.319000244140625,
+        "original_outer_gap_m_at_crown": 0.45200061798095703,
+        "original_min_outer_gap_m": 0.0,
+        "constructed_only_between_source_endpoints": true,
+        "description": "Display return bounded by the two existing calibrated wall meshes. Original faces and positions are retained; the closed interval is derived from their surveyed geometry, not an independently photographed joint."
+      },
+      "ceiling": {
+        "source_nodes": [
+          "cal7_blue_upper_closure",
+          "cal7_blue_upper_front_closure",
+          "cal2_blue_south_partition",
+          "cal2_blue_east_wall"
+        ],
+        "underside_z_m": 2.83,
+        "area_m2": 21.914716229358127,
+        "edge_vertices": 164,
+        "construction": "Gallery ceiling follows the registered upper crown and straight partitions. Its finish comes from the crown. The ceiling face and straight upper infills are inferred."
+      },
+      "slanted_opening": {
+        "source_nodes": [
+          "cal7_blue_slanted_return",
+          "cal7_blue_deep_reveal",
+          "cal7_blue_slanted_black_foot"
+        ],
+        "foot_and_lintel_positions": "original endpoints",
+        "reference_frames": [
+          "supplement5 at 4.5, 5.0 and 5.5 s",
+          "supplement7 at 8.0 s"
+        ],
+        "straight_z_intervals_m": [
+          [
+            0.0,
+            0.42719212018824526
+          ],
+          [
+            0.6271921201882452,
+            2.13
+          ]
+        ],
+        "profile": "Both reveal edges follow two 3D line segments. Tangent blends join them at the knee and header. The glass plane, arc seam and original finishes constrain the trim."
+      }
+    },
+    {
+      "output": "assets/models/hall.glb",
+      "output_sha256": "0c2e221dce9d16dd125f40982e436d6c76ebdee219ce9dc4eb36d007188a6b85",
+      "source_root": "26_Office_Extension_20261029",
+      "sources": {
+        "lobby_extension.glb": "d0c0688e095e69b7885c5bbcfe78dd6e5814ffaec9fc9930312f36053784249f",
+        "appearance_v11.glb": "b4494c924083ef6da5591f4d9eae74491a4b189d27cc470c73157d1252b9da85",
+        "appearance_v15.glb": "c8f924b0b9da6bbcc6435431c0839ce4e15f34fedf1f38749fa6847b2db85221",
+        "floor_gap_v16.glb": "6a4bd82aa76464ca7286efbce5f774dca2550a56167812450d6218c8bd513336"
+      },
+      "frame": "Source world metres, +Z up. No relative translations, independent centering, or rotation of wall and floor.",
+      "bounds_metres": [
+        [
+          -5.760000228881836,
+          -7.400578022003174,
+          -0.0020000000949949026
+        ],
+        [
+          5.214496612548828,
+          8.395283699035645,
+          2.740000009536743
+        ]
+      ],
+      "contact_checks": {
+        "mesh_nodes": 107,
+        "floor_height_m": 0,
+        "wall_base_height_m": 0.0,
+        "wall_arc_length_m": 16.18701493205174,
+        "wall_foot_samples": 601,
+        "max_pinned_wall_vertex_error_m": 4.414951487802408e-07,
+        "max_floor_to_wall_gap_m": 2.739326359997322e-07,
+        "max_gap_without_cal16_repair_m": 0.5000710655742902,
+        "double_covered_floor_area_m2": 8.502752280037384e-09,
+        "blue_ring_uv_bytes_reused_on_top": true,
+        "embedded_texture_bytes_identical_to_source": true
+      },
+      "wall_finish": {
+        "common_surface": "Wall, light channel, skirting, screens and printed traces follow one continuous fitted facade; floor boundary pinned.",
+        "max_deviation_m": 0.03674310037201822,
+        "sample_pitch_m": 0.072,
+        "terminal_return_original": true
+      }
+    },
+    {
+      "output": "assets/models/poster-lobster.glb",
+      "output_sha256": "33e23fb22041d360d0470a60cf621e6d61f2fa8de4a55197948b412d873f8c6c",
+      "title": "天树陪你一起养龙虾",
+      "order": 1,
+      "source_layers": [
+        {
+          "name": "meeting_posters_connected.glb",
+          "sha256": "890d5c631c2aced5072eb1959ab2c301855d664f4903f0f99067d70d467326ed"
+        },
+        {
+          "name": "meeting_junction_slim.glb",
+          "sha256": "712cc0e48e2cb482e1f8c804cce7ea4e6c695dfc41104ad439d1e13c7c2ffc97"
+        }
+      ],
+      "parts": [
+        {
+          "node": "photo_sign_red_leaning_base",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 40
+        },
+        {
+          "node": "photo_sign_red_leaning_back",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 12
+        },
+        {
+          "node": "photo_sign_red_leaning_front",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 12
+        },
+        {
+          "node": "meeting_detail_rollup_foot_0",
+          "source_layer": "meeting_junction_slim.glb",
+          "triangles": 84
+        },
+        {
+          "node": "meeting_detail_rollup_foot_1",
+          "source_layer": "meeting_junction_slim.glb",
+          "triangles": 84
+        }
+      ],
+      "textures": {
+        "red_leaning": {
+          "sha256": "673358284dec08fca2d8fc4f53aa43a51115cd3579e85a03102f680e8e28c58d",
+          "resolution": [
+            1536,
+            3872
+          ],
+          "source": "runtime/meeting_posters/detail/red_leaning.jpg"
+        }
+      },
+      "stand_width_height_depth_metres": [
+        0.898074,
+        2.247758,
+        0.310001
+      ],
+      "gallery_pose_check": {
+        "input_sha256": "30bc27dacc30f5372b9b05e33c097d27a0b9f7fa9901881d5337e0e844445403",
+        "source_photo_jpeg_sha256": {
+          "red_leaning": "673358284dec08fca2d8fc4f53aa43a51115cd3579e85a03102f680e8e28c58d"
+        },
+        "source_pose": {
+          "front_corners_bottom_left_clockwise_m": [
+            [
+              -0.429036617,
+              0.085414462,
+              0.096550278
+            ],
+            [
+              0.429036885,
+              0.085414462,
+              0.096550278
+            ],
+            [
+              0.429036856,
+              2.218541861,
+              -0.26205498
+            ],
+            [
+              -0.429036647,
+              2.218541861,
+              -0.26205498
+            ]
+          ],
+          "horizontal_edge_roll_deg": {
+            "bottom": 0.0,
+            "top": 0.0
+          },
+          "long_edge_deviation_from_vertical_deg": {
+            "right": 9.542901308541508,
+            "left": 9.542901308541508
+          },
+          "long_edge_depth_lean_deg": {
+            "right": -9.542901308541476,
+            "left": -9.542901308541476
+          },
+          "face_facing_deviation_from_plus_Z_deg": 9.542901308541476,
+          "long_edge_lateral_drift_m": 2.9802322387695312e-08,
+          "top_to_bottom_depth_delta_m": -0.35860525816679,
+          "rectangular_corner_deviation_deg": 7.894126810015223e-07,
+          "edge_lengths_width_height_m": [
+            0.858073502779007,
+            2.1630603853450077
+          ],
+          "cassette_bottom_pitch_deg": 0.0,
+          "cassette_horizontal_long_edge_deg": 3.353281003249618e-05,
+          "foot_floor_minimum_y_m": [
+            0.0010000000474974513,
+            0.0010000000474974513
+          ],
+          "foot_floor_to_top_m": [
+            0.00899999972898513,
+            0.00899999972898513
+          ]
+        },
+        "upright_pose": {
+          "front_corners_bottom_left_clockwise_m": [
+            [
+              -0.429037035,
+              0.084697217,
+              -0.015449245
+            ],
+            [
+              0.429036468,
+              0.084697217,
+              -0.015449245
+            ],
+            [
+              0.429036438,
+              2.247757673,
+              -0.015449245
+            ],
+            [
+              -0.429037064,
+              2.247757673,
+              -0.015449245
+            ]
+          ],
+          "horizontal_edge_roll_deg": {
+            "bottom": 0.0,
+            "top": 0.0
+          },
+          "long_edge_deviation_from_vertical_deg": {
+            "right": 7.894126525038497e-07,
+            "left": 7.894126525038497e-07
+          },
+          "long_edge_depth_lean_deg": {
+            "right": 0.0,
+            "left": 0.0
+          },
+          "face_facing_deviation_from_plus_Z_deg": 0.0,
+          "long_edge_lateral_drift_m": 2.9802322387695312e-08,
+          "top_to_bottom_depth_delta_m": 0.0,
+          "rectangular_corner_deviation_deg": 7.894126525798129e-07,
+          "edge_lengths_width_height_m": [
+            0.858073502779007,
+            2.1630604565143585
+          ],
+          "cassette_bottom_pitch_deg": 0.0,
+          "cassette_horizontal_long_edge_deg": 1.0803096015625003e-07,
+          "foot_floor_minimum_y_m": [
+            0.0,
+            0.0
+          ],
+          "foot_floor_to_top_m": [
+            0.008999999612569809,
+            0.008999999612569809
+          ]
+        },
+        "front_ink_skin_depth_m": 0.0006002914160490036,
+        "backing_depth_m": 0.004000898450613022,
+        "front_to_rear_total_depth_m": 0.005100600062929089,
+        "base_underside_to_feet_top_gap_m": {
+          "meeting_detail_rollup_foot_0": 0.0,
+          "meeting_detail_rollup_foot_1": 0.0
+        },
+        "sheet_insertion_into_cassette_range_m": [
+          0.002000000932503479,
+          0.002085643006502838
+        ],
+        "printed_texture_and_UV_preserved": true
+      }
+    },
+    {
+      "output": "assets/models/poster-education.glb",
+      "output_sha256": "4d7912e60cc303c4a6203ee2c0750699832fc2b82d2e490c5c92f9c637141e8e",
+      "title": "邀您携手开启具身智能教育新纪元",
+      "order": 2,
+      "source_layers": [
+        {
+          "name": "meeting_posters_connected.glb",
+          "sha256": "890d5c631c2aced5072eb1959ab2c301855d664f4903f0f99067d70d467326ed"
+        },
+        {
+          "name": "meeting_junction_slim.glb",
+          "sha256": "712cc0e48e2cb482e1f8c804cce7ea4e6c695dfc41104ad439d1e13c7c2ffc97"
+        }
+      ],
+      "parts": [
+        {
+          "node": "photo_sign_white_narrow_base",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 20
+        },
+        {
+          "node": "photo_sign_white_narrow_back",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 12
+        },
+        {
+          "node": "photo_sign_white_narrow_front",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 12
+        },
+        {
+          "node": "photo_sign_white_narrow_frame",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 716
+        },
+        {
+          "node": "photo_sign_white_narrow_ties",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 128
+        }
+      ],
+      "textures": {
+        "white_narrow": {
+          "sha256": "88e34b0ac55f8ba27aeaf863c5d727fc150e72a30edbf9b0e26e69a72f645e60",
+          "resolution": [
+            1536,
+            3401
+          ],
+          "source": "runtime/meeting_posters/detail/white_narrow.jpg"
+        }
+      },
+      "stand_width_height_depth_metres": [
+        0.978832,
+        2.112076,
+        0.24
+      ]
+    },
+    {
+      "output": "assets/models/poster-innovators.glb",
+      "output_sha256": "2706453da964c4ded48f8e3a473e82a47de983fe02df0c7a24b2762994685355",
+      "title": "赋能下一代创新者",
+      "order": 3,
+      "source_layers": [
+        {
+          "name": "meeting_posters_connected.glb",
+          "sha256": "890d5c631c2aced5072eb1959ab2c301855d664f4903f0f99067d70d467326ed"
+        },
+        {
+          "name": "meeting_junction_slim.glb",
+          "sha256": "712cc0e48e2cb482e1f8c804cce7ea4e6c695dfc41104ad439d1e13c7c2ffc97"
+        }
+      ],
+      "parts": [
+        {
+          "node": "photo_sign_blue_dark_base",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 20
+        },
+        {
+          "node": "photo_sign_blue_dark_back",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 12
+        },
+        {
+          "node": "photo_sign_blue_dark_front",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 12
+        },
+        {
+          "node": "photo_sign_blue_dark_frame",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 716
+        },
+        {
+          "node": "photo_sign_blue_dark_ties",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 128
+        },
+        {
+          "node": "meeting_detail_activity_collage",
+          "source_layer": "meeting_junction_slim.glb",
+          "triangles": 12
+        }
+      ],
+      "textures": {
+        "blue_dark": {
+          "sha256": "e771fff95a313a33148fd41458dc2f9420529f7cad4385cadd029d5f21bda4c6",
+          "resolution": [
+            1536,
+            3468
+          ],
+          "source": "runtime/meeting_posters/detail/blue_dark.jpg"
+        },
+        "activity_collage": {
+          "sha256": "fcfe81db2b9f60ef2f31fcb480bf3d202b3ad30c880bb6b48700381cdcc76b75",
+          "resolution": [
+            4096,
+            2632
+          ],
+          "source": "runtime/meeting_posters/junction/activity_collage.jpg"
+        }
+      },
+      "stand_width_height_depth_metres": [
+        0.97405,
+        2.14,
+        0.240001
+      ]
+    },
+    {
+      "output": "assets/models/poster-workshop.glb",
+      "output_sha256": "a5699aff6ed30c6a26df4005375b93f2df5935b9a47d18f502c24e61e56dfc3f",
+      "title": "具身智能机器狗视觉导航巡检工作坊",
+      "order": 4,
+      "source_layers": [
+        {
+          "name": "meeting_posters_connected.glb",
+          "sha256": "890d5c631c2aced5072eb1959ab2c301855d664f4903f0f99067d70d467326ed"
+        },
+        {
+          "name": "meeting_junction_slim.glb",
+          "sha256": "712cc0e48e2cb482e1f8c804cce7ea4e6c695dfc41104ad439d1e13c7c2ffc97"
+        }
+      ],
+      "parts": [
+        {
+          "node": "photo_sign_blue_dog_base",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 20
+        },
+        {
+          "node": "photo_sign_blue_dog_back",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 12
+        },
+        {
+          "node": "photo_sign_blue_dog_front",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 12
+        },
+        {
+          "node": "photo_sign_blue_dog_frame",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 716
+        },
+        {
+          "node": "photo_sign_blue_dog_ties",
+          "source_layer": "meeting_posters_connected.glb",
+          "triangles": 128
+        }
+      ],
+      "textures": {
+        "blue_dog": {
+          "sha256": "98b606af1d3920d5f721f7e4c930d4d5d6a68c7cf5a59c8534d18d900f668a59",
+          "resolution": [
+            1536,
+            3373
+          ],
+          "source": "runtime/meeting_posters/detail/blue_dog.jpg"
+        }
+      },
+      "stand_width_height_depth_metres": [
+        0.988757,
+        2.114825,
+        0.251572
+      ]
+    },
+    {
+      "output": "assets/models/poster-vla.glb",
+      "output_sha256": "c607f0a3d5b84b0449e8f7bf8f19e937e9667b01f90343f3657930eb5a2eed36",
+      "id": "poster-vla",
+      "title": "具身智能 VLA 线下实训营",
+      "builder": "scripts/extract_corridor_posters.py",
+      "source": "scene/route.glb",
+      "source_sha256": "a8c15a13401048605dad5511d84a151b9915679cebdb05f08a2401ba00b8bc5c",
+      "source_nodes": [
+        "route_freestanding_0_rail",
+        "route_freestanding_0_face",
+        "route_freestanding_0_eyelet_0_0",
+        "route_freestanding_0_tether_0_0",
+        "route_freestanding_0_eyelet_0_1",
+        "route_freestanding_0_tether_0_1",
+        "route_freestanding_0_eyelet_1_0",
+        "route_freestanding_0_tether_1_0",
+        "route_freestanding_0_eyelet_1_1",
+        "route_freestanding_0_tether_1_1",
+        "route_freestanding_0_foot"
+      ],
+      "source_image": "office_robot_posters",
+      "source_image_sha256": "2d11b2c264558568bd9bd443ef8f7a6d62d9eec985cb2db460dd38ccbfe21feb",
+      "print_crop_pixels": [
+        8,
+        0,
+        792,
+        1856
+      ],
+      "print_sha256": "2794c3c19f58b57ac032d632e40ef6533150ee05a72bc0956699c2431589ce21",
+      "print_size": [
+        784,
+        1856
+      ],
+      "stand_width_height_depth_metres": [
+        0.758,
+        1.898,
+        0.296
+      ],
+      "azimuth_limit_degrees": 60,
+      "order": 5,
+      "source_root": "27_BlueFlow_Office_Elevator_20261111"
+    },
+    {
+      "output": "assets/models/poster-manipulation.glb",
+      "output_sha256": "6339230b2dfd7d43e9bde2b3ca0fc02668042903129072b26cad66e0bd6b8700",
+      "id": "poster-manipulation",
+      "title": "具身智能线下实训营 · 机械臂操作与抓取",
+      "builder": "scripts/extract_corridor_posters.py",
+      "source": "scene/route.glb",
+      "source_sha256": "a8c15a13401048605dad5511d84a151b9915679cebdb05f08a2401ba00b8bc5c",
+      "source_nodes": [
+        "route_freestanding_1_rail",
+        "route_freestanding_1_face",
+        "route_freestanding_1_eyelet_0_0",
+        "route_freestanding_1_tether_0_0",
+        "route_freestanding_1_eyelet_0_1",
+        "route_freestanding_1_tether_0_1",
+        "route_freestanding_1_eyelet_1_0",
+        "route_freestanding_1_tether_1_0",
+        "route_freestanding_1_eyelet_1_1",
+        "route_freestanding_1_tether_1_1",
+        "route_freestanding_1_foot"
+      ],
+      "source_image": "office_robot_posters",
+      "source_image_sha256": "2d11b2c264558568bd9bd443ef8f7a6d62d9eec985cb2db460dd38ccbfe21feb",
+      "print_crop_pixels": [
+        808,
+        0,
+        1592,
+        1856
+      ],
+      "print_sha256": "e8ec47d3f3622a755013130c50df4113e71aa62d4cc1a10c02a02d14435d1cdc",
+      "print_size": [
+        784,
+        1856
+      ],
+      "stand_width_height_depth_metres": [
+        0.758,
+        1.898,
+        0.296
+      ],
+      "azimuth_limit_degrees": 60,
+      "order": 6,
+      "source_root": "27_BlueFlow_Office_Elevator_20261111"
+    },
+    {
+      "output": "assets/models/poster-humanoid.glb",
+      "output_sha256": "4260869dd5add07334ff86db48d67b077d3157552faeffe17f579425c27cd941",
+      "id": "poster-humanoid",
+      "title": "人形机器人线下实训营",
+      "builder": "scripts/extract_corridor_posters.py",
+      "source": "scene/route.glb",
+      "source_sha256": "a8c15a13401048605dad5511d84a151b9915679cebdb05f08a2401ba00b8bc5c",
+      "source_nodes": [
+        "route_freestanding_2_rail",
+        "route_freestanding_2_face",
+        "route_freestanding_2_eyelet_0_0",
+        "route_freestanding_2_tether_0_0",
+        "route_freestanding_2_eyelet_0_1",
+        "route_freestanding_2_tether_0_1",
+        "route_freestanding_2_eyelet_1_0",
+        "route_freestanding_2_tether_1_0",
+        "route_freestanding_2_eyelet_1_1",
+        "route_freestanding_2_tether_1_1",
+        "route_freestanding_2_foot"
+      ],
+      "source_image": "office_robot_posters",
+      "source_image_sha256": "2d11b2c264558568bd9bd443ef8f7a6d62d9eec985cb2db460dd38ccbfe21feb",
+      "print_crop_pixels": [
+        1608,
+        0,
+        2392,
+        1856
+      ],
+      "print_sha256": "d738e4ae654cf4eb36e4ca6c5f14da5daefdc280d337f335bac17511db2c5a27",
+      "print_size": [
+        784,
+        1856
+      ],
+      "stand_width_height_depth_metres": [
+        0.758,
+        1.898,
+        0.296
+      ],
+      "azimuth_limit_degrees": 60,
+      "order": 7,
+      "source_root": "27_BlueFlow_Office_Elevator_20261111"
+    },
+    {
+      "output": "assets/models/poster-activity-schedule.glb",
+      "output_sha256": "68ea8c7e6b7e123eb1739e3471b0b108d1f1dec6f8d202eb8bead264d37a221e",
+      "id": "poster-activity-schedule",
+      "title": "创新基地活动排期",
+      "builder": "scripts/extract_corridor_posters.py",
+      "source": "scene/route.glb",
+      "source_sha256": "a8c15a13401048605dad5511d84a151b9915679cebdb05f08a2401ba00b8bc5c",
+      "source_nodes": [
+        "route_schedule_print",
+        "route_schedule_back",
+        "route_schedule_upright_0",
+        "route_schedule_upright_1",
+        "route_schedule_rail",
+        "route_schedule_foot"
+      ],
+      "source_image": "activity_schedule",
+      "source_image_sha256": "e017be3b68baef110e4be2db1bd265b0a8ea227ccd8a50314522a838955fcdec",
+      "print_crop_pixels": [
+        0,
+        0,
+        1344,
+        2620
+      ],
+      "print_sha256": "088ee7f36e52fc561c3b2c6f314a2445528384d3bb9968b197d0e0238c839e0e",
+      "print_size": [
+        1344,
+        2620
+      ],
+      "stand_width_height_depth_metres": [
+        0.8,
+        1.68196,
+        0.255
+      ],
+      "azimuth_limit_degrees": 60,
+      "source_photos": [
+        "20261113-124501.402-6.jpg"
+      ],
+      "source_size_pixels": [
+        1344,
+        3040
+      ],
+      "exhibit": "Full January–December table, without the QR footer",
+      "gallery_frame_height_removed_m": 0.244539,
+      "order": 8,
+      "source_root": "27_BlueFlow_Office_Elevator_20261111"
+    }
+  ]
+}
